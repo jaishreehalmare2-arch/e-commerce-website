@@ -1,0 +1,21 @@
+.cart-popup {
+  position: fixed;
+  top: 100px;
+  right: 20px;
+  background-color: #c60a55;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  z-index: 9999;
+  box-shadow: 0 2px 8px rgba(187, 122, 154, 0.685);
+  animation: popupFade 0.5s ease-in-out;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+
+@keyframes popupFade {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
